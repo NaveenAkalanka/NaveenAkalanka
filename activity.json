@@ -1,0 +1,47 @@
+{
+  "user": "NaveenAkalanka",
+  "updated": "2026-12-12 05:20 UTC",
+  "repos": 17,
+  "stars": 1,
+  "followers": 2,
+  "events_sampled": 18,
+  "weeks": [
+    0,
+    0,
+    0,
+    16,
+    0,
+    0,
+    0,
+    2
+  ],
+  "week_labels": [
+    "19 Oct",
+    "26 Oct",
+    "02 Nov",
+    "09 Nov",
+    "16 Nov",
+    "23 Nov",
+    "30 Nov",
+    "07 Dec"
+  ],
+  "languages": {
+    "HCL": 1,
+    "JavaScript": 8,
+    "TypeScript": 6
+  },
+  "recent": [
+    {
+      "name": "CloudOps-Series",
+      "pushed": "2026-12-10"
+    },
+    {
+      "name": "lookmd",
+      "pushed": "2026-11-12"
+    },
+    {
+      "name": "ClusterEye",
+      "pushed": "2026-11-12"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "user": "NaveenAkalanka",
+  "updated": "2026-12-14 03:25 UTC",
+  "repos": 18,
+  "stars": 1,
+  "followers": 1,
+  "events_sampled": 12,
+  "weeks": [
+    0,
+    0,
+    9,
+    0,
+    0,
+    0,
+    3,
+    0
+  ],
+  "week_labels": [
+    "26 Oct",
+    "02 Nov",
+    "09 Nov",
+    "16 Nov",
+    "23 Nov",
+    "30 Nov",
+    "07 Dec",
+    "14 Dec"
+  ],
+  "languages": {
+    "HCL": 2,
+    "JavaScript": 8,
+    "TypeScript": 6
+  },
+  "recent": [
+    {
+      "name": "Terraform-Proxmox-Platform",
+      "pushed": "2026-12-13"
+    },
+    {
+      "name": "CloudOps-Series",
+      "pushed": "2026-12-10"
+    },
+    {
+      "name": "lookmd",
+      "pushed": "2026-11-12"
+    }
+  ]
+}
